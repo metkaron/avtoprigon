@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AVENTRA — Автомобили под ключ</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header" id="header">
+
+    <div class="container header-inner">
+
+        <a href="#home" class="logo">
+            <span class="logo-mark">A</span>
+
+            <div>
+                <strong>AVENTRA</strong>
+                <small>AUTO IMPORT</small>
+            </div>
+        </a>
+
+        <nav class="nav">
+
+            <a href="#home">Главная</a>
+            <a href="#catalog">Автомобили</a>
+            <a href="#process">Как это работает</a>
+            <a href="#about">О компании</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#contacts">Контакты</a>
+
+        </nav>
+
+        <div class="header-actions">
+
+            <a
+                href="https://t.me/"
+                class="telegram"
+                target="_blank"
+            >
+                <i class="fa-brands fa-telegram"></i>
+            </a>
+
+            <button
+                class="header-cta"
+                data-open-form
+            >
+                Подобрать автомобиль
+            </button>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+
+        <a href="#home">Главная</a>
+        <a href="#catalog">Автомобили</a>
+        <a href="#process">Как это работает</a>
+        <a href="#about">О компании</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+
+        <button data-open-form>
+            Подобрать автомобиль
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<main>
+
+<section class="hero" id="home">
+
+    <img
+        class="hero-bg"
+        src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=2200&q=90"
+        alt="Premium automobile"
+    >
+
+    <div class="hero-gradient"></div>
+
+    <div class="container hero-inner">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                <span></span>
+                PREMIUM AUTO IMPORT
+            </div>
+
+            <h1>
+                АВТОМОБИЛЬ
+                <span>ИЗ-ЗА ГРАНИЦЫ</span>
+                — ПОД КЛЮЧ
+            </h1>
+
+            <p>
+                Подберём, проверим, доставим и оформим
+                автомобиль под ваши требования.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button
+                    class="btn btn-accent"
+                    data-open-form
+                >
+                    Подобрать автомобиль
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <a
+                    href="#calculator"
+                    class="btn btn-outline"
+                >
+                    Рассчитать стоимость
+                </a>
+
+            </div>
+
+            <div class="trust-row">
+
+                <div>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Проверка<br>автомобиля</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-receipt"></i>
+                    <span>Прозрачная<br>стоимость</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-route"></i>
+                    <span>Доставка<br>под ключ</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-number">
+            <span>01</span>
+            <div></div>
+            <small>YOUR CAR.<br>OUR ROUTE.</small>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SEARCH ================= -->
+
+<section class="search-section">
+
+    <div class="container">
+
+        <div class="search-box">
+
+            <div class="search-heading">
+
+                <span>01 / SEARCH</span>
+
+                <h2>
+                    НАЙДЁМ
+                    <strong>ВАШ АВТОМОБИЛЬ</strong>
+                </h2>
+
+                <p>
+                    Укажите основные параметры —
+                    мы найдём подходящие варианты.
+                </p>
+
+            </div>
+
+            <form id="searchForm" class="search-form">
+
+                <label>
+                    Марка
+                    <select id="brandSearch">
+                        <option value="">Любая</option>
+                        <option value="BMW">BMW</option>
+                        <option value="Mercedes-Benz">Mercedes-Benz</option>
+                        <option value="Toyota">Toyota</option>
+                        <option value="Porsche">Porsche</option>
+                        <option value="Hyundai">Hyundai</option>
+                    </select>
+                </label>
+
+                <label>
+                    Модель
+                    <input
+                        type="text"
+                        id="modelSearch"
+                        placeholder="Например, X5"
+                    >
+                </label>
+
+                <label>
+                    Год
+                    <select id="yearSearch">
+                        <option value="">Любой</option>
+                        <option value="2025">2025</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                    </select>
+                </label>
+
+                <label>
+                    Бюджет
+                    <select id="budgetSearch">
+                        <option value="">Любой</option>
+                        <option value="30000">$30 000</option>
+                        <option value="50000">$50 000</option>
+                        <option value="70000">$70 000</option>
+                        <option value="100000">$100 000+</option>
+                    </select>
+                </label>
+
+                <label>
+                    Страна
+                    <select id="countrySearch">
+                        <option value="">Любая</option>
+                        <option value="Корея">Корея</option>
+                        <option value="Китай">Китай</option>
+                        <option value="ОАЭ">ОАЭ</option>
+                        <option value="Германия">Германия</option>
+                    </select>
+                </label>
+
+                <label>
+                    Кузов
+                    <select id="bodySearch">
+                        <option value="">Любой</option>
+                        <option value="SUV">SUV</option>
+                        <option value="Sedan">Седан</option>
+                        <option value="Coupe">Купе</option>
+                    </select>
+                </label>
+
+                <button class="search-button">
+                    Найти автомобиль
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CATALOG ================= -->
+
+<section class="catalog section" id="catalog">
+
+    <div class="container">
+
+        <div class="section-head">
+
+            <div>
+
+                <span class="section-label">
+                    02 / CATALOG
+                </span>
+
+                <h2>
+                    АВТОМОБИЛИ
+                    <span>В НАЛИЧИИ</span>
+                </h2>
+
+            </div>
+
+            <p>
+                Реальные автомобили,
+                которые можно привезти под заказ.
+            </p>
+
+        </div>
+
+
+        <div class="filters">
+
+            <button
+                class="filter active"
+                data-filter="all"
+            >
+                Все
+            </button>
+
+            <button
+                class="filter"
+                data-filter="BMW"
+            >
+                BMW
+            </button>
+
+            <button
+                class="filter"
+                data-filter="Mercedes-Benz"
+            >
+                Mercedes
+            </button>
+
+            <button
+                class="filter"
+                data-filter="Toyota"
+            >
+                Toyota
+            </button>
+
+            <button
+                class="filter"
+                data-filter="Porsche"
+            >
+                Porsche
+            </button>
+
+            <button
+                class="filter"
+                data-filter="SUV"
+            >
+                SUV
+            </button>
+
+        </div>
+
+
+        <div class="cars-grid" id="carsGrid"></div>
+
+        <div
+            class="empty-cars"
+            id="emptyCars"
+        >
+            <i class="fa-solid fa-car"></i>
+            <h3>Автомобили не найдены</h3>
+            <p>Попробуйте изменить параметры поиска.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROCESS ================= -->
+
+<section class="process section" id="process">
+
+    <div class="container">
+
+        <div class="section-head">
+
+            <div>
+
+                <span class="section-label">
+                    03 / PROCESS
+                </span>
+
+                <h2>
+                    КАК ЭТО
+                    <span>РАБОТАЕТ</span>
+                </h2>
+
+            </div>
+
+            <p>
+                От первого запроса до передачи
+                автомобиля — один понятный процесс.
+            </p>
+
+        </div>
+
+
+        <div class="process-grid">
+
+            <article class="process-card reveal">
+
+                <span>01</span>
+
+                <i class="fa-regular fa-paper-plane"></i>
+
+                <h3>
+                    Оставляете заявку
+                </h3>
+
+                <p>
+                    Рассказываете, какой автомобиль
+                    хотите и в каком бюджете.
+                </p>
+
+            </article>
+
+            <article class="process-card reveal">
+
+                <span>02</span>
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <h3>
+                    Подбираем автомобиль
+                </h3>
+
+                <p>
+                    Ищем подходящие варианты
+                    на проверенных площадках.
+                </p>
+
+            </article>
+
+            <article class="process-card reveal">
+
+                <span>03</span>
+
+                <i class="fa-solid fa-shield"></i>
+
+                <h3>
+                    Проверяем автомобиль
+                </h3>
+
+                <p>
+                    Проверяем историю, состояние
+                    и документы автомобиля.
+                </p>
+
+            </article>
+
+            <article class="process-card reveal">
+
+                <span>04</span>
+
+                <i class="fa-solid fa-ship"></i>
+
+                <h3>
+                    Организуем доставку
+                </h3>
+
+                <p>
+                    Контролируем логистику
+                    на каждом этапе пути.
+                </p>
+
+            </article>
+
+            <article class="process-card reveal">
+
+                <span>05</span>
+
+                <i class="fa-solid fa-key"></i>
+
+                <h3>
+                    Передаём автомобиль
+                </h3>
+
+                <p>
+                    Вы получаете автомобиль
+                    и полный комплект документов.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BENEFITS ================= -->
+
+<section class="benefits section">
+
+    <div class="container">
+
+        <div class="section-head">
+
+            <div>
+
+                <span class="section-label">
+                    04 / WHY US
+                </span>
+
+                <h2>
+                    ПОЧЕМУ
+                    <span>AVENTRA</span>
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <div class="benefits-grid">
+
+            <article class="benefit reveal">
+                <span>01</span>
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <h3>История автомобиля</h3>
+                <p>Проверяем прошлое автомобиля до покупки.</p>
+            </article>
+
+            <article class="benefit reveal">
+                <span>02</span>
+                <i class="fa-solid fa-car-burst"></i>
+                <h3>Техническая проверка</h3>
+                <p>Проверяем состояние автомобиля перед сделкой.</p>
+            </article>
+
+            <article class="benefit reveal">
+                <span>03</span>
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+                <h3>Прозрачная стоимость</h3>
+                <p>Показываем из чего складывается итоговая цена.</p>
+            </article>
+
+            <article class="benefit reveal">
+                <span>04</span>
+                <i class="fa-solid fa-location-crosshairs"></i>
+                <h3>Контроль доставки</h3>
+                <p>Следим за автомобилем на всём маршруте.</p>
+            </article>
+
+            <article class="benefit reveal">
+                <span>05</span>
+                <i class="fa-solid fa-headset"></i>
+                <h3>Поддержка клиента</h3>
+                <p>Остаёмся на связи от заявки до получения.</p>
+            </article>
+
+            <article class="benefit reveal">
+                <span>06</span>
+                <i class="fa-solid fa-file-signature"></i>
+                <h3>Документы</h3>
+                <p>Помогаем разобраться со всеми необходимыми документами.</p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CALCULATOR ================= -->
+
+<section class="calculator section" id="calculator">
+
+    <div class="container calculator-grid">
+
+        <div class="calculator-intro">
+
+            <span class="section-label">
+                05 / CALCULATOR
+            </span>
+
+            <h2>
+                РАССЧИТАЙТЕ
+                <span>СТОИМОСТЬ</span>
+            </h2>
+
+            <p>
+                Получите предварительную оценку
+                автомобиля с учётом доставки
+                и дополнительных расходов.
+            </p>
+
+            <div class="calculator-note">
+                <i class="fa-solid fa-circle-info"></i>
+                Расчёт является ориентировочным.
+                Точная стоимость определяется
+                после подбора автомобиля.
+            </div>
+
+        </div>
+
+
+        <div class="calculator-card">
+
+            <label>
+                Цена автомобиля, $
+                <input
+                    type="number"
+                    id="carPrice"
+                    value="30000"
+                    min="1000"
+                >
+            </label>
+
+            <label>
+                Страна
+
+                <select id="calcCountry">
+
+                    <option value="1">Корея</option>
+                    <option value="1.08">Китай</option>
+                    <option value="1.12">ОАЭ</option>
+                    <option value="1.15">Германия</option>
+
+                </select>
+
+            </label>
+
+            <label>
+                Доставка, $
+                <input
+                    type="number"
+                    id="delivery"
+                    value="2500"
+                    min="0"
+                >
+            </label>
+
+            <label>
+                Дополнительные расходы, $
+                <input
+                    type="number"
+                    id="extra"
+                    value="1500"
+                    min="0"
+                >
+            </label>
+
+            <div class="calculator-result">
+
+                <span>
+                    Ориентировочная стоимость
+                </span>
+
+                <strong id="calcResult">
+                    $34 000
+                </strong>
+
+            </div>
+
+            <button
+                class="btn btn-accent full"
+                data-open-form
+            >
+                Получить точный расчёт
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= REVIEWS ================= -->
+
+<section class="reviews section" id="reviews">
+
+    <div class="container">
+
+        <div class="section-head">
+
+            <div>
+
+                <span class="section-label">
+                    06 / REVIEWS
+                </span>
+
+                <h2>
+                    НАС
+                    <span>РЕКОМЕНДУЮТ</span>
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <div class="reviews-grid">
+
+            <article class="review-card reveal">
+
+                <div class="review-car">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=85"
+                        alt="BMW"
+                    >
+
+                </div>
+
+                <div class="review-content">
+
+                    <div class="review-author">
+                        <strong>Александр</strong>
+                        <span>BMW X5</span>
+                    </div>
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        Всё прошло максимально прозрачно.
+                        От выбора автомобиля до доставки
+                        постоянно был на связи менеджер.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="review-card reveal">
+
+                <div class="review-car">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=85"
+                        alt="Mercedes"
+                    >
+
+                </div>
+
+                <div class="review-content">
+
+                    <div class="review-author">
+                        <strong>Дмитрий</strong>
+                        <span>Mercedes-Benz GLE</span>
+                    </div>
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        Понравился подход. Мне показали
+                        несколько вариантов и подробно
+                        объяснили каждый расход.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="review-card reveal">
+
+                <div class="review-car">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85"
+                        alt="Porsche"
+                    >
+
+                </div>
+
+                <div class="review-content">
+
+                    <div class="review-author">
+                        <strong>Илья</strong>
+                        <span>Porsche 911</span>
+                    </div>
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        Автомобиль приехал именно таким,
+                        каким его показывали на этапе подбора.
+                        Отличный сервис.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about section" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=1400&q=85"
+                alt="Premium car"
+            >
+
+            <div class="about-image-tag">
+                AVENTRA / EST. 2019
+            </div>
+
+        </div>
+
+
+        <div class="about-content">
+
+            <span class="section-label">
+                07 / ABOUT US
+            </span>
+
+            <h2>
+                ПРИВОЗИМ
+                <span>БОЛЬШЕ,</span>
+                ЧЕМ АВТОМОБИЛИ.
+            </h2>
+
+            <p>
+                AVENTRA — сервис по подбору и доставке
+                автомобилей из Кореи, Китая, ОАЭ,
+                Европы и других стран.
+            </p>
+
+            <p>
+                Мы объединяем подбор, проверку,
+                логистику и сопровождение сделки
+                в один понятный процесс.
+            </p>
+
+
+            <div class="stats">
+
+                <div>
+                    <strong>500+</strong>
+                    <span>АВТОМОБИЛЕЙ</span>
+                </div>
+
+                <div>
+                    <strong>7+</strong>
+                    <span>ЛЕТ ОПЫТА</span>
+                </div>
+
+                <div>
+                    <strong>20+</strong>
+                    <span>СТРАН</span>
+                </div>
+
+                <div>
+                    <strong>98%</strong>
+                    <span>РЕКОМЕНДУЮТ</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FAQ ================= -->
+
+<section class="faq section">
+
+    <div class="container faq-grid">
+
+        <div>
+
+            <span class="section-label">
+                08 / FAQ
+            </span>
+
+            <h2>
+                ЧАСТЫЕ
+                <span>ВОПРОСЫ</span>
+            </h2>
+
+        </div>
+
+
+        <div class="faq-list">
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Сколько занимает доставка?
+
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+
+                <div class="faq-answer">
+                    Срок зависит от страны отправления,
+                    маршрута и конкретного автомобиля.
+                    После подбора мы сообщаем
+                    ориентировочные сроки.
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Как проходит проверка автомобиля?
+
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+
+                <div class="faq-answer">
+                    Проверяем историю, документы,
+                    техническое состояние и соответствие
+                    автомобиля заявленным параметрам.
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Можно ли привезти конкретную модель?
+
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+
+                <div class="faq-answer">
+                    Да. Вы можете указать конкретную
+                    марку, модель, комплектацию и бюджет.
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Из чего складывается стоимость?
+
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+
+                <div class="faq-answer">
+                    В стоимость могут входить цена автомобиля,
+                    комиссия, логистика, таможенные и
+                    другие необходимые расходы.
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Можно ли заказать автомобиль под бюджет?
+
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+
+                <div class="faq-answer">
+                    Да. Назовите бюджет и требования —
+                    мы предложим подходящие варианты.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FINAL CTA ================= -->
+
+<section class="final-cta">
+
+    <div class="container">
+
+        <span>
+            YOUR NEXT CAR STARTS HERE
+        </span>
+
+        <h2>
+            НАШЛИ АВТОМОБИЛЬ
+            <br>
+            <strong>МЕЧТЫ?</strong>
+        </h2>
+
+        <p>
+            Привезём его для вас.
+        </p>
+
+        <button
+            class="btn btn-accent"
+            data-open-form
+        >
+            Оставить заявку
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer id="contacts">
+
+    <div class="container footer-grid">
+
+        <div class="footer-brand">
+
+            <a href="#home" class="logo">
+
+                <span class="logo-mark">A</span>
+
+                <div>
+                    <strong>AVENTRA</strong>
+                    <small>AUTO IMPORT</small>
+                </div>
+
+            </a>
+
+            <p>
+                Автомобили из-за границы
+                под ключ.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <span>НАВИГАЦИЯ</span>
+
+            <a href="#catalog">Автомобили</a>
+            <a href="#process">Как это работает</a>
+            <a href="#about">О компании</a>
+            <a href="#reviews">Отзывы</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <span>КОНТАКТЫ</span>
+
+            <a href="tel:+998900000000">
+                +998 90 000 00 00
+            </a>
+
+            <a href="https://t.me/" target="_blank">
+                Telegram
+            </a>
+
+            <a href="https://instagram.com/" target="_blank">
+                Instagram
+            </a>
+
+            <p>
+                Ташкент, Узбекистан
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="container footer-bottom">
+
+        <span>
+            © 2026 AVENTRA AUTO IMPORT
+        </span>
+
+        <span>
+            PREMIUM AUTO SERVICE
+        </span>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= MODAL ================= -->
+
+<div class="modal" id="carModal">
+
+    <div class="modal-backdrop"></div>
+
+    <div class="modal-window">
+
+        <button
+            class="modal-close"
+            id="modalClose"
+        >
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <img
+            id="modalImage"
+            src=""
+            alt=""
+        >
+
+        <div class="modal-info">
+
+            <span id="modalCountry"></span>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalSpecs"></p>
+
+            <strong id="modalPrice"></strong>
+
+            <button
+                class="btn btn-accent full"
+                data-open-form
+            >
+                Запросить автомобиль
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= FORM MODAL ================= -->
+
+<div class="form-modal" id="formModal">
+
+    <div class="form-backdrop"></div>
+
+    <div class="request-box">
+
+        <button
+            class="modal-close"
+            id="formClose"
+        >
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <span class="section-label">
+            REQUEST / 01
+        </span>
+
+        <h2>
+            ПОДБЕРЁМ
+            <span>ВАШ АВТОМОБИЛЬ</span>
+        </h2>
+
+        <p>
+            Оставьте контакты — свяжемся
+            и обсудим ваш запрос.
+        </p>
+
+        <form id="requestForm">
+
+            <input
+                type="text"
+                placeholder="Ваше имя"
+                required
+            >
+
+            <input
+                type="tel"
+                placeholder="Телефон / Telegram"
+                required
+            >
+
+            <select>
+                <option>Интересующий автомобиль</option>
+                <option>BMW</option>
+                <option>Mercedes-Benz</option>
+                <option>Toyota</option>
+                <option>Porsche</option>
+                <option>Другой</option>
+            </select>
+
+            <textarea
+                placeholder="Расскажите о ваших требованиях"
+            ></textarea>
+
+            <button class="btn btn-accent full">
+                Отправить заявку
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </form>
+
+        <div
+            class="form-success"
+            id="formSuccess"
+        >
+            <i class="fa-solid fa-check"></i>
+
+            <h3>
+                Заявка отправлена
+            </h3>
+
+            <p>
+                Мы свяжемся с вами
+                в ближайшее время.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
